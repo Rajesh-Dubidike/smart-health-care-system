@@ -1,0 +1,13 @@
+backend/.env
+backend/*.db
+backend/instance/*.db
+backend/app/ai/model/*.joblib
+backend/uploads/
+uploads/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/**/__pycache__/
+frontend/node_modules/
+frontend/dist/
+backend/logs/
+frontend/logs/

@@ -1,0 +1,1 @@
+import api from './api'; export const doctorDashboard=()=>api.get('/doctors/dashboard'); export const patientSummary=id=>api.get(`/doctors/patients/${id}/summary`); export const updateStatus=(id,status)=>api.put(`/doctors/appointments/${id}/status`,{status});

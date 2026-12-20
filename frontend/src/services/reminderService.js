@@ -1,0 +1,1 @@
+import api from './api'; export const reminders=()=>api.get('/reminders'); export const addReminder=data=>api.post('/reminders',data); export const editReminder=(id,data)=>api.put(`/reminders/${id}`,data); export const completeReminder=id=>api.put(`/reminders/${id}/complete`); export const deleteReminder=id=>api.delete(`/reminders/${id}`);

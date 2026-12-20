@@ -1,0 +1,1 @@
+import api from './api'; export const doctors=()=>api.get('/doctors'); export const appointments=()=>api.get('/appointments'); export const book=data=>api.post('/appointments',data); export const updateAppointment=(id,data)=>api.put(`/appointments/${id}`,data); export const cancelAppointment=id=>api.delete(`/appointments/${id}`);
